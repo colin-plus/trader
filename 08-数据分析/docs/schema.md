@@ -1,3 +1,6 @@
+---
+updated: 2026-10-28
+---
 # 数据模型规范（Schema 权威文档）
 
 > 观澜（TideScope）数据层设计文档。数据库实现见 `scripts/apply_schema.py`（幂等重建）。

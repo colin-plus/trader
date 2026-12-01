@@ -9,5 +9,6 @@
   "translucency": false,
   "showViewHeader": true,
   "nativeMenus": true,
-  "cssTheme": "GitHub Theme"
+  "cssTheme": "GitHub Theme",
+  "showRibbon": true
 }
