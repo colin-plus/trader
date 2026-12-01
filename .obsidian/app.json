@@ -7,9 +7,9 @@
   "propertiesInDocument": "visible",
   "promptDelete": false,
   "pdfExportSettings": {
-    "pageSize": "Letter",
-    "landscape": false,
-    "margin": "2",
+    "pageSize": "A4",
+    "landscape": true,
+    "margin": "0",
     "downscalePercent": 100
   },
   "alwaysUpdateLinks": true,
