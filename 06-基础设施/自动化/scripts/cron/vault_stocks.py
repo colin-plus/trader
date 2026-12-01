@@ -16,7 +16,7 @@ import sys
 import time
 from pathlib import Path
 
-VAULT = Path("/Users/zhanglubing/Obsidian/trader")
+VAULT = Path("/Users/zhanglubing/Workspace/trading/trader")
 ARCHIVE = VAULT / "03-市场研究/个股档案"
 PROFILE_SCRIPTS = Path("/Users/zhanglubing/.hermes/profiles/trader/scripts")
 

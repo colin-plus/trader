@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""日线行情批量采集：腾讯 fqkline → daily_kline（9 只关注标的，近 5 年）。
+"""日线行情批量采集：腾讯 fqkline → daily_kline（10 只关注标的，近 5 年）。
 
 数据源：web.ifzq.gtimg.cn/appstock/app/fqkline/get（前复权，稳定）。
 幂等：同日覆盖（ON CONFLICT DO UPDATE），历史保留。
@@ -17,6 +17,7 @@ CODES = [
     ("003043", "sz"), ("601838", "sh"), ("603005", "sh"),
     ("600900", "sh"), ("600105", "sh"), ("600036", "sh"),
     ("600487", "sh"), ("600919", "sh"), ("000651", "sz"),
+    ("603203", "sh"),
 ]
 
 

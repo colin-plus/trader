@@ -16,7 +16,7 @@ import duckdb
 
 ROOT = Path(__file__).resolve().parent.parent          # 08-数据分析
 DB = ROOT / "data" / "trader.duckdb"
-ARCHIVE = Path("/Users/zhanglubing/Obsidian/trader/03-市场研究/个股档案")
+ARCHIVE = Path("/Users/zhanglubing/Workspace/trading/trader/03-市场研究/个股档案")
 FOLDER_RE = re.compile(r"^(.+)（([0-9]{6})）$")
 
 

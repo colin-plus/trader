@@ -15,7 +15,7 @@ import urllib.request
 import duckdb
 import pandas as pd
 
-VAULT = pathlib.Path("/Users/zhanglubing/Obsidian/trader")
+VAULT = pathlib.Path("/Users/zhanglubing/Workspace/trading/trader")
 DB_PATH = pathlib.Path(__file__).parent.parent / "data" / "trader.duckdb"
 ARCHIVE = VAULT / "03-市场研究" / "个股档案"
 
